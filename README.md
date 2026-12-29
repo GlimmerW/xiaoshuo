@@ -35,3 +35,8 @@ cp -r skills/fanqie-author skills/fanqie-editor ~/.gemini/config/skills/
 ```bash
 python3 ~/.gemini/config/skills/fanqie-editor/scripts/check_chapter.py <章节文件或目录>
 ```
+
+## 参考教程文档（`docs/`）
+
+- [番茄小说投稿前必读_全系列完整教程.md](docs/番茄小说投稿前必读_全系列完整教程.md)
+- [番茄小说投稿前自查清单_速查表.md](docs/番茄小说投稿前自查清单_速查表.md)
